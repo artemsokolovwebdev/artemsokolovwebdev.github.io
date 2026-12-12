@@ -7,8 +7,8 @@
     <style>
         /* CSS-VARIABLEN FÜR LIGHT & DARK THEME */
         html {
-        scroll-behavior: smooth;
-        scroll-padding-top: 90px;
+            scroll-behavior: smooth;
+            scroll-padding-top: 90px;
         }
         :root {
             --bg-color: #f8f9fa;
@@ -218,6 +218,16 @@
             font-weight: 500;
         }
 
+        /* KONTAKT LINKS */
+        #contact a {
+            color: var(--accent-color);
+            text-decoration: none;
+        }
+
+        #contact a:hover {
+            text-decoration: underline;
+        }
+
         /* FOOTER */
         footer {
             text-align: center;
@@ -260,15 +270,13 @@
         <section class="hero">
             <h1>Hallo, ich bin Artem 👋</h1>
             <p>Auszubildender im Bereich Cross-Media Design an der SRH, mit Fokus auf Front-End-Webentwicklung und interaktive Benutzeroberflächen.</p>
-                <a href="#projects" class="btn">Projekte ansehen</a>
-                
-            </div>
+            <a href="#projects" class="btn">Projekte ansehen</a>
         </section>
 
         <!-- ÜBER MICH -->
         <section id="about">
             <h2>Über mich</h2>
-            <p>Ich verbinde visuelles Design (UI/UX, Cross-Media) mit praktischer Front-End-Entwicklung in HTML, CSS und Vanilla JavaScript. Mein Ziel ist es, sauberen, optimierten Code mit durchdachten Benutzeroberflächen zu kombinieren.</p>
+            <p>Ich verbinde visuelles Design (UI/UX, Cross-Media) mit praktischer Front-End-Entwicklung in HTML, CSS, JavaScript, TypeScript und React. Mein Ziel ist es, sauberen, optimierten Code mit durchdachten Benutzeroberflächen zu kombinieren.</p>
         </section>
 
         <!-- PROJEKTE -->
@@ -276,7 +284,27 @@
             <h2>Projekte</h2>
             <div class="projects-grid">
 
-                <!-- Projekt 1 (Game Promo Site) -->
+                <!-- Projekt 1 (Finance Tracker) -->
+                <div class="card">
+                    <div class="card-img" style="background: linear-gradient(135deg, #1e3a8a, #166534); color:#fff; display:flex; align-items:center; justify-content:center; font-weight:bold; font-size:1.2rem;">Finance Tracker</div>
+                    <div class="card-body">
+                        <div class="card-title">Finance Tracker</div>
+                        <div class="card-text">Single-Page-Anwendung zur Verwaltung von Einnahmen und Ausgaben in mehreren Währungen. Beinhaltet Live-Wechselkurse über eine Bank-API, dynamische Kategorien, Filterung sowie interaktive Ausgaben- und Einnahmen-Diagramme.</div>
+                        <div class="tags">
+                            <span class="tag">React</span>
+                            <span class="tag">TypeScript</span>
+                            <span class="tag">React Router</span>
+                            <span class="tag">Recharts</span>
+                            <span class="tag">Vite</span>
+                        </div>
+                        <div class="card-links">
+                            <a href="https://github.com/artemsokolovwebdev/Finance-Tracker" target="_blank">Quellcode</a>
+                            <a href="https://artemsokolovwebdev.github.io/Finance-Tracker/" target="_blank">Live-Demo →</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Projekt 2 (Game Promo Site) -->
                 <div class="card">
                     <img src="p/Screenshot 2026-10-11 125517.png" alt="Promo-Website für ein Spiel" class="card-img">
                     <div class="card-body">
@@ -294,7 +322,7 @@
                     </div>
                 </div>
 
-                <!-- Projekt 2 (To-Do List App) -->
+                <!-- Projekt 3 (To-Do List App) -->
                 <div class="card">
                     <img src="p/TO-DO.png" alt="To-Do-Liste Web-App" class="card-img">
                     <div class="card-body">
@@ -312,7 +340,7 @@
                     </div>
                 </div>
 
-               <!-- Projekt 3 (Taschenrechner) -->
+                <!-- Projekt 4 (Taschenrechner) -->
                 <div class="card">
                     <img src="p/TaschenRechner.png" alt="Taschenrechner Web-App" class="card-img">
                     <div class="card-body">
@@ -330,9 +358,10 @@
                     </div>
                 </div>
 
-                <!-- Projekt 4 (Media & Design) -->
-                <div class="card" style="margin-top: 20px;">
-                    <img src="p/Hintergrund_Hauptmenü.png" alt="Promo-Website für ein Spiel" class="card-img">                    
+                <!-- Projekt 5 (Media & Design) -->
+                <div class="card">
+                    <img src="p/Hintergrund_Hauptmenü.png" alt="Game-Trailer & Grafikdesign" class="card-img">
+                    <div class="card-body">
                         <div class="card-title">Game-Trailer & Grafikdesign</div>
                         <div class="card-text">Erstellung eines Videotrailers und visueller Assets im Rahmen des Cross-Media-Design-Studiums mit Adobe Premiere Pro und Illustrator.</div>
                         <div class="tags">
@@ -353,8 +382,10 @@
         <section id="skills">
             <h2>Tech-Stack & Tools</h2>
             <div class="skills-list">
+                <div class="skill-item">React</div>
+                <div class="skill-item">TypeScript</div>
                 <div class="skill-item">HTML5 / CSS3</div>
-                <div class="skill-item">Vanilla JavaScript (ES6+)</div>
+                <div class="skill-item">JavaScript (ES6+)</div>
                 <div class="skill-item">Git / GitHub</div>
                 <div class="skill-item">Figma (UI/UX)</div>
                 <div class="skill-item">Adobe CC (Premiere Pro, Illustrator)</div>
